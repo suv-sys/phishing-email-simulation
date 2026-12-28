@@ -55,7 +55,7 @@ phishing-email-simulation/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/phishing-email-simulation.git
+git clone https://github.com/suv-sys/phishing-email-simulation.git
 cd phishing-email-simulation
 ```
 
