@@ -1,0 +1,23 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Local SQLite database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Temporary testing file
+test_tracking.py
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
